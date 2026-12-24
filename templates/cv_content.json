@@ -1,0 +1,21 @@
+{
+  "_help": "Everything that can go on a CV. See examples/cv_content.json for a filled-in version. Bullets must match the approved part of Evidence_Bank.md word for word. Use **two stars** for bold and -- for a dash.",
+  "paper": "letter",
+  "person": {
+    "name": "[[ASK: name as it should appear on the CV]]",
+    "email": "[[ASK: email]]",
+    "phone": "[[ASK: phone with country code]]",
+    "location": "",
+    "links": []
+  },
+  "section_titles": {
+    "skills": "Skills",
+    "awards": "Awards & Honors"
+  },
+  "education": [],
+  "experience": [],
+  "projects": [],
+  "leadership": [],
+  "awards": [],
+  "publications": []
+}

@@ -1,0 +1,9 @@
+{
+  "_help": "A made-up new graduate looking for software and data roles in the UK, Ireland and the Netherlands, or remote.",
+  "title_words": ["software", "developer", "backend", "full stack", "full-stack", "data engineer", "data analyst"],
+  "exclude_title_words": ["senior", "sr", "staff", "principal", "lead", "manager", "director", "head of", "ii", "iii"],
+  "level_words": ["graduate", "new grad", "junior", "early career", "entry level", "entry-level", "associate"],
+  "experience_phrases": ["entry level", "entry-level", "new graduates", "recent graduates", "early career", "0-2 years", "1+ years"],
+  "locations": ["united kingdom", "uk", "london", "leeds", "manchester", "ireland", "dublin", "netherlands", "amsterdam"],
+  "include_remote": true
+}

@@ -1,0 +1,92 @@
+{
+  "_help": "A made-up person, to show the format. Never copy anything from here into a real CV.",
+  "paper": "a4",
+  "person": {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@example.com",
+    "phone": "+44 20 7946 0000",
+    "location": "",
+    "links": [
+      { "text": "linkedin.com/in/example-sam-rivera", "url": "https://www.example.com/linkedin" },
+      { "text": "github.com/example-sam-rivera", "url": "https://www.example.com/github" }
+    ]
+  },
+  "section_titles": {
+    "skills": "Technical Skills",
+    "awards": "Awards & Honors"
+  },
+  "education": [
+    {
+      "key": "uni",
+      "school": "Example University",
+      "dates": "Sep 2023 -- Jun 2027",
+      "degree": "BSc Computer Science, First Class (expected)",
+      "location": "Leeds, UK"
+    }
+  ],
+  "experience": [
+    {
+      "key": "harbourline",
+      "title": "Software Engineer Intern",
+      "company": "Harbourline Freight",
+      "dates": "Jun 2026 -- Sep 2026",
+      "stack": "Python, FastAPI, PostgreSQL, Docker",
+      "bullets": {
+        "dispatch": "Cut the time to assign a delivery from **9 to 4 minutes** by building a dispatch screen that suggests the nearest free driver.",
+        "reports": "Saved the operations team **5 hours** a week by replacing hand-made spreadsheets with a scheduled report.",
+        "tests": "Raised test coverage of the billing service from **41% to 78%** by adding tests for every past invoice bug."
+      }
+    },
+    {
+      "key": "bluefern",
+      "title": "Data Analyst Intern",
+      "company": "Bluefern Health",
+      "dates": "Jun 2025 -- Aug 2025",
+      "stack": "SQL, Python, Power BI",
+      "bullets": {
+        "noshow": "Reduced missed appointments by **12%** by finding the clinics where reminder texts were sent too late.",
+        "dashboard": "Gave **30** clinic managers daily waiting-time figures by building a Power BI dashboard on the booking data."
+      }
+    }
+  ],
+  "projects": [
+    {
+      "key": "tidewatch",
+      "name": "Tidewatch -- Flood Alerts for Small Towns",
+      "url": "https://www.example.com/tidewatch",
+      "stack": "TypeScript, React, Node.js",
+      "dates": "Jan 2026 -- Apr 2026",
+      "bullets": {
+        "alerts": "Co-built a web app that texts residents within **2 minutes** of a river sensor passing its warning level.",
+        "offline": "Kept alerts working through network drops by queueing messages on the device and sending them on reconnect."
+      }
+    },
+    {
+      "key": "chess",
+      "name": "Pocket Chess Engine",
+      "url": "https://www.example.com/chess",
+      "stack": "C++",
+      "dates": "Oct 2025 -- Dec 2025",
+      "bullets": {
+        "speed": "Searched positions **6x** faster by storing the board as 64-bit integers and caching repeated positions."
+      }
+    }
+  ],
+  "leadership": [
+    {
+      "key": "society",
+      "title": "Events Lead",
+      "company": "Computing Society",
+      "dates": "Sep 2025 -- Jun 2026",
+      "stack": "",
+      "bullets": {
+        "workshops": "Ran **8** evening workshops on Git and web development for first-year students."
+      }
+    }
+  ],
+  "awards": [
+    { "key": "hack", "text": "2nd place, Example University Hackathon (40 teams)", "date": "2026" },
+    { "key": "dean", "text": "Dean's Scholarship for Academic Excellence", "date": "2023 -- 2027" }
+  ],
+  "publications": []
+}

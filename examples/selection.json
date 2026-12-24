@@ -1,0 +1,21 @@
+{
+  "name": "Sam_Rivera_ExampleCo_Backend_Engineer_London",
+  "sections": ["education", "skills", "experience", "projects", "leadership", "awards"],
+  "max_pages": 1,
+  "education": ["uni"],
+  "skills": {
+    "Languages": "Python, SQL, TypeScript, C++",
+    "Technologies": "FastAPI, PostgreSQL, Docker, React, Node.js, Power BI",
+    "Tools": "Git, CI/CD, Automated Testing"
+  },
+  "experience": [
+    ["harbourline", ["dispatch", "tests", "reports"]],
+    ["bluefern", ["noshow", "dashboard"]]
+  ],
+  "projects": [
+    ["tidewatch", ["alerts", "offline"]],
+    ["chess", ["speed"]]
+  ],
+  "leadership": [["society", ["workshops"]]],
+  "awards": ["hack", "dean"]
+}

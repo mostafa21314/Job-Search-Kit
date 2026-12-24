@@ -1,0 +1,9 @@
+{
+  "_help": "What the job board script looks for. Whole words, any capitals. An empty list means no limit. A job is kept if its title has one of title_words and none of exclude_title_words, its place matches, and its level matches. level_words are checked in the title, experience_phrases in the description. See examples/search_config.json.",
+  "title_words": ["[[ASK: words in the job titles you want]]"],
+  "exclude_title_words": ["[[ASK: words that rule a job out, such as senior or director]]"],
+  "level_words": ["[[ASK: words that show the right level, such as graduate or junior]]"],
+  "experience_phrases": ["[[ASK: phrases in a description that show the right level, such as entry level]]"],
+  "locations": ["[[ASK: cities and countries]]"],
+  "include_remote": true
+}
